@@ -53,11 +53,6 @@ export default function Header() {
               </Link>
             </li>
             <li>
-              <Link to="/shop" className="text-gray-700 hover:text-primary transition font-bold">
-                Shop
-              </Link>
-            </li>
-            <li>
               <Link to="/contact" className="text-gray-700 hover:text-primary transition font-bold">
                 Contact
               </Link>

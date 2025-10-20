@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom'
-import { jsxDEV } from "react/jsx-dev-runtime";
 import { useState, useEffect } from 'react';
 
 export default function Home() {
@@ -8,7 +7,7 @@ export default function Home() {
       id: 1,
 
 
-      image: "https://scontent.fpnh5-2.fna.fbcdn.net/v/t39.30808-6/540288926_1077650707850528_6206245510443374897_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=86c6b0&_nc_eui2=AeHdJ1VQEn-ypQGqxuqfrY8TdPB1e7ld1mV08HV7uV3WZXHgRYUxVmvl7g-jlNA9uG1mhH1M_m77QpNqw3lHU-vP&_nc_ohc=ZkoAsbwDzwAQ7kNvwEhqDeL&_nc_oc=AdkvrW3JyoWHsZx1JRZh_L5pkMrDTXro7tLMPk_BJvwo_DeMzkS71mmVvdUiIWmoVR0&_nc_zt=23&_nc_ht=scontent.fpnh5-2.fna&_nc_gid=fdxDZJYGpHX4Tg-9f4zeiQ&oh=00_AfdzkAApbkCoBY0ipY_N8cXdFOIb9XUenL1jQBKERGSYtQ&oe=68F1CF1B"
+      image: "https://images.squarespace-cdn.com/content/v1/584f6bbef5e23149e5522201/6a9a5013-dc1d-4d18-83ef-f3fbdaf62dc4/Q+Courses+Launch_Horizontal+ENG.png"
     },
     {
       id: 2,
@@ -24,7 +23,7 @@ export default function Home() {
   ];
 
   const [current, setCurrent] = useState(0);
-  const [autoPlay, setAutoPlay] = useState(true);
+  const [autoPlay] = useState(true);
 
   // Auto-advance slides
   useEffect(() => {
