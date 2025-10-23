@@ -18,7 +18,7 @@ const tailwindConfig = {
 
 // Apply the custom config
 if (typeof tailwind !== 'undefined') {
-  tailwind.config = tailwindConfig;
+  tailwind.config = tailwindConfig 
 }
 
 // Main App component
@@ -34,13 +34,11 @@ export default function App() {
         
         <div className="max-w-4xl mx-auto">
           
-          {/* Our Story Section */}
           <div className="bg-white border-l-4 border-primary rounded-xl shadow-xl p-8 mb-8">
             <h2 className="text-3xl font-bold mb-4 flex items-center text-primary">
               <Quote className="w-6 h-6 mr-3" /> Our Story
             </h2>
             
-            {/* Image with Fade-in Animation */}
             <div className="mb-6 overflow-hidden rounded-lg shadow-md animate-fadeIn" style={{ animationDelay: '0.3s' }}>
                 <img 
                     src="https://cdn.pixabay.com/photo/2024/06/01/00/29/coffee-8801300_640.jpg" 
@@ -52,7 +50,7 @@ export default function App() {
             <p className="text-gray-700 leading-relaxed mb-4 border-b pb-4 border-gray-200">
               Welcome to our restaurant, where passion for food meets exceptional service. 
               Since our founding, we've been dedicated to creating memorable dining experiences 
-              for our guests using only the finest, **locally-sourced ingredients**.
+              for our guests using only the finest, **locally-sourced ingredients.
             </p>
             <p className="text-gray-700 leading-relaxed">
               Our team of talented chefs brings years of culinary expertise to every dish, 
@@ -61,7 +59,6 @@ export default function App() {
             </p>
           </div>
 
-          {/* Mission & Values Section */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
             <div className="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition duration-300">
               <h3 className="text-xl font-bold mb-3 text-primary flex items-center">
@@ -94,10 +91,9 @@ export default function App() {
             </div>
           </div>
           
-          {/* Action and Conditional Logic Section */}
           <div className="flex justify-center mb-8">
             <button
-              onClick={() => setShowChefBio(prev => !prev)} // Toggles the state
+              onClick={() => setShowChefBio(prev => !prev)}
               className={`
                 btn py-3 px-8 text-lg font-semibold rounded-full shadow-lg transition duration-300
                 ${showChefBio 
@@ -134,7 +130,6 @@ export default function App() {
             </div>
           )}
 
-          {/* Call to Action Section (Original Footer) */}
           <div className="text-red rounded-xl p-8 text-center shadow-lg mt-12">
             <h3 className="text-3xl font-bold mb-4">Join Us Today</h3>
             <p className="mb-6 text-lg">

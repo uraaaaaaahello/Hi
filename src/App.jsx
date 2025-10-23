@@ -4,21 +4,21 @@ import Menu from './page/Menu'
 import About from './page/About'
 import Contact from './page/Contect'
 
-import Header from './components/Header'
+import Navbar from './components/Navbar'
 import Footer from './components/Footer';
-import SearchResults from './page/SearchResults'
-
+import CardContext from './page/CardContext'
 const App = () => {
  return (
     <div className="flex flex-col min-h-screen">
-      <Header/>
+      <Navbar/>
       <main className="flex-grow">
         <Routes>
-          <Route path="/" element={<Home/>} />
+          <Route path="/home" element={<Home/>} />
           <Route path="/menu" element={<Menu/>} />
           <Route path="/about" element={<About/>} />
           <Route path="/contact" element={<Contact/>} />
-          <Route path="/search" element={<SearchResults/>} />
+          <Route path="/card" element={<CardContext/>} />
+          
         </Routes>
       </main>
       <Footer/>
